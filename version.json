@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "url": "https://github.com/danszanto/TVSFit-releases/releases/tag/v1.3.0",
-  "download": "https://github.com/danszanto/TVSFit-releases/releases/download/v1.3.0/TVSFit-Setup-1.3.0.exe",
-  "notes": "# TVSFit 1.3.0\n\n### New\n- **AI clients can use TVSFit** (Claude Code, Claude Desktop and others that support MCP): `TVSFit.exe --mcp` runs it as an MCP\n  server, without a window. The assistant can read your devices, runs and curves, simulate a case in ADS, run, follow and\n  stop a fit, score and plot results, and write CST netlists. It uses your TVSFit settings and never changes a device profile;\n  its fits are run folders you can add to a device. To add it to Claude Code, run this in PowerShell:\n  `claude mcp add tvsfit --scope user '--' \"$env:LOCALAPPDATA\\Programs\\TVSFit\\TVSFit.exe\" --mcp`\n  On Linux it is `TVSFit --mcp`. Setup and examples: Help > Use TVSFit from an AI assistant.\n\n### Fixed\n- Help, First-time setup: Run Transient Sims also needs the two ASU licenses with ADS 2027.\n"
+  "version": "1.3.1",
+  "url": "https://github.com/danszanto/TVSFit-releases/releases/tag/v1.3.1",
+  "download": "https://github.com/danszanto/TVSFit-releases/releases/download/v1.3.1/TVSFit-Setup-1.3.1.exe",
+  "notes": "# TVSFit 1.3.1\n\n### New\n- Tutorial: red boxes in the pictures mark the most important places, with the number of the step. Point at a box to enlarge that\n  part of the picture; click the picture to see all of it full size.\n- All pictures in the help are sharper.\n"
 }
